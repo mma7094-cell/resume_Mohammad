@@ -1,0 +1,312 @@
+/* ===== Theme colors (light mode is default) ===== */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --card: #f3f5f8;
+  --accent: #1f4e8c;
+  --bar-bg: #dde3ea;
+}
+
+body.dark {
+  --bg: #2b2b2b;
+  --text: #ffffff;
+  --card: #3a3a3a;
+  --accent: #6fa8ff;
+  --bar-bg: #555555;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ===== Header with gradient ===== */
+header {
+  background: linear-gradient(135deg, #0b2545, #1f4e8c, #3e7cb1);
+  color: #ffffff;
+  text-align: center;
+  padding: 60px 20px 40px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.6rem;
+}
+
+header h2 {
+  margin: 6px 0;
+  font-weight: normal;
+}
+
+.location {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.header-buttons {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  gap: 8px;
+}
+
+.header-buttons button {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.header-buttons button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== Sections ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin: 40px 0;
+}
+
+.section-title {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 6px;
+}
+
+/* ===== About ===== */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.profile-pic {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* If you add a real photo, use <img class="profile-pic" src="me.jpg"> */
+img.profile-pic {
+  object-fit: cover;
+}
+
+/* ===== Experience timeline ===== */
+.timeline {
+  list-style: none;
+  padding: 0;
+  border-left: 3px solid var(--accent);
+}
+
+.job-entry {
+  background: var(--card);
+  margin: 0 0 16px 20px;
+  padding: 14px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.job-entry:hover {
+  transform: translateX(6px);
+}
+
+.job-entry h3 {
+  margin: 0;
+}
+
+.job-role,
+.job-date {
+  margin: 2px 0;
+  font-style: italic;
+}
+
+/* ===== Skills with progress bars ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 30px;
+}
+
+.skill-name {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.bar {
+  background: var(--bar-bg);
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  border-radius: 6px;
+  transition: width 1.5s ease;
+}
+
+/* ===== Project cards ===== */
+.project-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  flex: 1 1 calc(50% - 20px);
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* ===== Links ===== */
+.links-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.link-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.circle-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* ===== Contact form ===== */
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+}
+
+#contact-form input,
+#contact-form textarea {
+  padding: 10px;
+  margin-bottom: 14px;
+  border: 1px solid #999999;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#contact-form button {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-error {
+  color: #d62828;
+  min-height: 1.2em;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--bar-bg);
+}
+
+.ai-note {
+  opacity: 0.7;
+}
+
+/* ===== Toast notification ===== */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222222;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+.toast.show {
+  opacity: 1;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 650px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .header-buttons {
+    position: static;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .links-row {
+    gap: 20px;
+  }
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Alteneeb | Resume</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- html2pdf.js library for the Download PDF button -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-buttons">
+      <button id="theme-toggle" type="button">Dark Mode</button>
+      <button id="download-pdf" type="button">Download PDF</button>
+    </div>
+    <h1>Mohammad Alteneeb</h1>
+    <h2>Cybersecurity Student</h2>
+    <p class="location">Penn State University | From Kuwait</p>
+  </header>
+
+  <main id="resume">
+
+    <!-- About Me -->
+    <section class="about-section" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="profile-pic" aria-label="Profile picture">MA</div>
+        <div class="about-text">
+          <p>My name is Mohammad Alteneeb, but most people call me Moe. I am a cybersecurity student at Penn State, and I come from Kuwait.</p>
+          <p>I chose cybersecurity because I want to protect my country from outside threats. Today, a lot of that protection happens behind a screen.</p>
+          <p>After I graduate, I plan to join the Kuwaiti Navy, like my father. He also studied cybersecurity, and he is my role model.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Path (click an entry to see a toast) -->
+    <section class="experience-section" id="experience">
+      <h2 class="section-title">Education and Path</h2>
+      <ul class="timeline">
+        <li class="job-entry" data-company="Penn State University">
+          <h3>Penn State University</h3>
+          <p class="job-role">B.S. student, Cybersecurity</p>
+          <p class="job-date">Current</p>
+          <p>Courses include technical writing (English 202C), public speaking (CAS 100), and statistics with R.</p>
+        </li>
+        <li class="job-entry" data-company="the Kuwaiti Navy">
+          <h3>Kuwaiti Navy</h3>
+          <p class="job-role">Career goal</p>
+          <p class="job-date">After graduation</p>
+          <p>I plan to use my cybersecurity training to help defend Kuwait.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills with progress bars -->
+    <section class="skills-section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <span class="skill-name">Technical Writing</span>
+          <div class="bar"><div class="bar-fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">Public Speaking</span>
+          <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">R / Data Analysis</span>
+          <div class="bar"><div class="bar-fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">HTML and CSS</span>
+          <div class="bar"><div class="bar-fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">JavaScript</span>
+          <div class="bar"><div class="bar-fill" data-level="50"></div></div>
+        </div>
+        <div class="skill">
+          <span class="skill-name">Arabic and English</span>
+          <div class="bar"><div class="bar-fill" data-level="90"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects as cards -->
+    <section class="projects-section" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-cards">
+        <div class="card">
+          <h3>Jump-Start Instructions Redesign</h3>
+          <p>I redesigned car jump-start instructions for new drivers. I used color-coded cables, steps in stages, a safety warning box, and my own connection diagram.</p>
+        </div>
+        <div class="card">
+          <h3>3D Printer Technical Description</h3>
+          <p>I wrote a technical description of the Prusa MK4S 3D printer. It explains the main parts and one full printing cycle.</p>
+        </div>
+        <div class="card">
+          <h3>Game Mod Install Guide</h3>
+          <p>I wrote step-by-step instructions to install a video game mod. It is made for beginner PC users and uses a simple layout.</p>
+        </div>
+        <div class="card">
+          <h3>Campus Bus Policy Speech</h3>
+          <p>I gave a policy speech about Penn State campus buses. Buses fill up fast, and I proposed ways to add more service.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Links (kept from starter file) -->
+    <section class="links-section" id="links">
+      <h2 class="section-title">Find Me Online</h2>
+      <div class="links-row">
+        <a class="link-item" href="#" target="_blank" rel="noopener">
+          <span class="circle-image" id="linkedin">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a class="link-item" href="#" target="_blank" rel="noopener">
+          <span class="circle-image" id="github">GH</span>
+          <span>GitHub</span>
+        </a>
+        <a class="link-item" href="#" target="_blank" rel="noopener">
+          <span class="circle-image" id="portfolio">P</span>
+          <span>Portfolio</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact form with validation -->
+    <section class="contact-section" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Send</button>
+        <p id="form-error" class="form-error"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mohammad Alteneeb</p>
+    <p class="ai-note">This site was built with help from generative AI (Claude, Anthropic).</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
